@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Alphinia Hotel",
+    "slug": "alphinia-hotel",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1F3A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alphinia.hotel"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B1F3A"
+      },
+      "package": "com.alphinia.hotel"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O app precisa acessar suas fotos para adicionar a foto do hóspede.",
+          "cameraPermission": "O app precisa acessar sua câmera para tirar foto do hóspede."
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
